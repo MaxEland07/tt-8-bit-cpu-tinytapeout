@@ -1,7 +1,7 @@
 # Tiny Tapeout project information
 project:
   title:        "Programmable 8-Bit CPU"      # Project title
-  author:       "Yousef Tamer"      # Your name
+  author:       "Yousef Abdelaziz"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "A custom programmable 8-bit CPU featuring an ALU, four registers, 16-bit instructions, conditional branching and external programming."      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
