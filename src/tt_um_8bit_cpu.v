@@ -1,4 +1,4 @@
-module tt_um_youseftamereee_8_bit_cpu_tinytapeout (
+module tt_um_maxeland07_8_bit_cpu (
     input wire [7:0] ui_in,
     output wire [7:0] uo_out,
 
